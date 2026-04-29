@@ -1,0 +1,37 @@
+# Weather Dashboard Requirements
+
+# GUI Framework
+PyQt5==5.15.9
+PyQt5-sip==12.13.0
+
+# API and HTTP
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Data Processing
+numpy==1.24.3
+pandas==2.0.3
+
+# Data Visualization
+matplotlib==3.7.2
+pyqtgraph==0.13.3
+Pillow==10.0.0
+
+# Database
+SQLAlchemy==2.0.20
+SQLite3-python==1.0.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Logging and Debugging
+loguru==0.7.0
+
+# Testing
+pytest==7.4.0
+pytest-cov==4.1.0
+responses==0.13.0
+
+# Packaging
+py2app==0.28
